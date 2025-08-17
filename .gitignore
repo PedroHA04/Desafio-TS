@@ -1,0 +1,15 @@
+# Ignorar dependências
+node_modules/
+
+# Ignorar arquivos de build
+dist/
+
+# Ignorar arquivos do VSCode
+.vscode/
+
+# Ignorar lock files se não quiser versionar
+package-lock.json
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
